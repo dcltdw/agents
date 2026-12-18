@@ -22,10 +22,10 @@ between them is a decision point rather than a seam to slide through.
 
 Roles are the rule; the names below are only today's answer to it:
 
-| phase | model *(mapping current as of 2026-07)* |
+| phase | model *(mapping current as of 2026-12)* |
 |---|---|
-| Brainstorming, design, exploring requirements, **writing the plan** | **Fable** |
-| **Executing a plan**, implementation, and the verification that follows | **Opus** |
+| Brainstorming, design, exploring requirements, **writing the plan** | **Opus** |
+| **Executing a plan**, implementation, and the verification that follows | **Sonnet** |
 
 Phases are one axis. Seats *within* a single execution phase — subagent
 dispatches in subagent-driven development — are another; see
@@ -110,13 +110,13 @@ reviewer, re-reviewer. Two rules and a ceiling:
   lost capability edge is recovered with independence instead: fresh
   context, and a brief that invites findings beyond the named risks.
 - **The ceiling: no seat runs Fable.** "One tier above" stops at the top of
-  the seat range. Fable is the design-phase model (see the table above); in
-  an execution seat it buys depth neither seat uses, at a multiple of the
-  cost. "Use the most capable model for review" is a misreading of this
-  rule, not a stricter version of it.
+  the seat range. Fable sits outside both the phase table and the seat
+  range; in an execution seat it buys depth neither seat uses, at a
+  multiple of the cost. "Use the most capable model for review" is a
+  misreading of this rule, not a stricter version of it.
 
 The seat range, like the phase table, names models only as today's answer
-*(mapping current as of 2026-08)*: **Sonnet** is the floor and the default
+*(mapping current as of 2026-12)*: **Sonnet** is the floor and the default
 implementer tier; **Opus** is the top and the reviewer tier. Re-pin on
 model releases.
 
