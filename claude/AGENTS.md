@@ -125,6 +125,12 @@ nothing about which model actually served the seat. Stamp commit trailers
 with what was requested (the Commits rule's model trailer; provenance is
 dcltdw/agents#18).
 
+## Progress during background work
+While subagents or long commands run, the controlling session posts a
+one-line status when each task starts and finishes: what's running, what's
+done, what's next. This is the controller's job, because a subagent's
+interim text doesn't reach dcltdw.
+
 ## Handing off to another model
 When the immediate next step you recommend is switching models — "switch to X and
 do Y" as the action to take *now*, not a switch mentioned as a later step — hand
